@@ -1,0 +1,7 @@
+{
+    "enabled": false,
+    "golden_url": "https://your-repo.example.com/golden/app.manifest",
+    "checksum": null,
+    "poll_interval": 5.0,
+    "max_repair_attempts": 3
+}
