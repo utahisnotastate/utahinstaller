@@ -69,8 +69,6 @@ def main(argv: list[str] | None = None) -> int:
         lazarus = None
 
         if args.lazarus_config:
-            import json
-
             settings = LazarusSettings.from_dict(
                 json.loads(Path(args.lazarus_config).read_text(encoding="utf-8"))
             )
